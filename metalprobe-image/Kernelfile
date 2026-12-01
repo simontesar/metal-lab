@@ -1,4 +1,4 @@
-from: git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux@v7.3.6
+from: git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux@v7.3.7
 options:
   enable:
   - EFI
