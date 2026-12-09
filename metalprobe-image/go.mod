@@ -4,10 +4,10 @@ go 1.26.3
 
 require (
 	github.com/insomniacslk/dhcp v0.0.0-20261014062924-c6bb46ad3f3a
-	github.com/ironcore-dev/metal-operator v0.8.0
+	github.com/ironcore-dev/metal-operator v0.8.1
 	github.com/u-root/u-root v0.16.0
 	github.com/vincent-petithory/dataurl v1.0.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
